@@ -1,25 +1,30 @@
-import logo from './logo.svg';
 import './App.css';
+
+import FirstComponent from "./components/FirstComponent";
+import AnotherComponent from "./components/anothercomponent";
+import Images from "./components/imagens";
+import Hooks from "./components/Hooks";
+import List from './components/list';
+import RenderCond from './components/RenderCond';
+import Fragment from './components/fragment';
+import Container from './components/Container';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="firstcomponent">
+   <h2>hello react</h2>
+   <FirstComponent />
+   <AnotherComponent />
+   <Images/>
+   <Hooks/>
+   <List/>
+   <RenderCond x={5} />
+   <Fragment />
+   <Container>
+    <h1>laurao!</h1>
+   </Container>
     </div>
   );
-}
+};
 
 export default App;
